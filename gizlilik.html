@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çapari — Gizlilik Politikası</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; line-height: 1.6; color: #1b2a33; }
+  h1 { font-size: 1.7rem; margin-bottom: 0; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; color: #0b6e8a; }
+  .meta { color: #5b6b75; margin-top: 4px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>Çapari Gizlilik Politikası</h1>
+<p class="meta">Yelkova Studio · Son güncelleme: 11 Aralık 2026</p>
+
+<p>Çapari, kıyı ve tekne balıkçıları için av tahmini, tür rehberi, av günlüğü ve göç takibi sunan bir Android uygulamasıdır. Bu metin, uygulamanın hangi verileri kullandığını, nerede tuttuğunu ve kimlerle paylaştığını anlatır. Uygulamada hesap açma, ad, e-posta ya da telefon numarası istenmez.</p>
+
+<h2>1. Yalnızca telefonunda kalan veriler</h2>
+<ul>
+  <li><strong>Av noktaların:</strong> Eklediğin noktaların adı ve koordinatları.</li>
+  <li><strong>Av günlüğün:</strong> Tür, boy, ağırlık, adet, tarih, yem, not ve eklediğin fotoğraflar.</li>
+  <li><strong>Ayarlar:</strong> Seçili nokta, tanıtımın görülüp görülmediği gibi tercihler.</li>
+</ul>
+<p>Bu veriler sunucularımıza gönderilmez. Uygulamayı silersen ya da uygulama verilerini temizlersen kalıcı olarak silinir. Av kartını paylaşmak istersen, paylaşımı sen başlatırsın ve seçtiğin uygulamaya yalnızca o kart gider.</p>
+
+<h2>2. Tahmin için gönderilen konum</h2>
+<p>Hava ve deniz tahminini almak için seçili av noktanın koordinatları <a href="https://open-meteo.com/">Open-Meteo</a> hava durumu servisine gönderilir. Bu istekte kimliğini belirleyen bir bilgi yoktur. Harita görüntüleri <a href="https://www.openstreetmap.org/">OpenStreetMap</a> sunucularından indirilir; bu sırada telefonunun IP adresi o sunuculara iletilir.</p>
+
+<h2>3. Göç bildirimleri (isteğe bağlı)</h2>
+<p>"Gördüm / tuttum" ile göç bildirimi gönderirsen:</p>
+<ul>
+  <li>Telefonunun o anki GPS konumu alınır, yaklaşık <strong>5 km</strong>'lik ızgaraya yuvarlanır ve tür, adet ve zamanla birlikte sunucuya kaydedilir. Tam konumun kaydedilmez.</li>
+  <li>Bildirim, diğer Çapari kullanıcılarına haritada gösterilir. Adın ya da hesabın görünmez.</li>
+  <li>Kötüye kullanımı önlemek için uygulama, cihazına özel <strong>anonim bir kimlik</strong> oluşturur. Bu kimlik bildirimlerini ve verdiğin "Ben de gördüm / Yanlış" oylarını eşleştirmek ve bildirim sınırını (saatte 1, günde 5) uygulamak için kullanılır.</li>
+  <li>Sahte konum uygulaması açıksa bildirim gönderilmez.</li>
+</ul>
+<p>Bildirimler ve oylar, Google'ın <a href="https://firebase.google.com/">Firebase</a> hizmetinde (Firestore, Avrupa – Frankfurt bölgesi) saklanır. Kendi bildirimini uygulamadan istediğin zaman silebilirsin. Bildirimler haritada 7 gün gösterilir.</p>
+<p>Uygulamanın gerçek ve değiştirilmemiş olduğunu doğrulamak için Firebase App Check ve Google Play Integrity kullanılır. Bu doğrulama, Google'a cihazına ve uygulamaya ilişkin teknik bilgiler gönderebilir.</p>
+
+<h2>4. İzinler</h2>
+<ul>
+  <li><strong>Konum:</strong> Bulunduğun yeri av noktası olarak eklemek ve göç bildirimi göndermek için. Yalnızca bu işlemleri başlattığında kullanılır; arka planda konum alınmaz.</li>
+  <li><strong>Kamera ve fotoğraflar:</strong> Av günlüğüne fotoğraf eklemek için. Fotoğraflar telefonunda kalır.</li>
+  <li><strong>İnternet:</strong> Tahmin, harita ve göç bildirimleri için.</li>
+</ul>
+
+<h2>5. Yapmadıklarımız</h2>
+<ul>
+  <li>Reklam göstermiyoruz ve reklam kimliği kullanmıyoruz.</li>
+  <li>Analiz ya da takip aracı kullanmıyoruz.</li>
+  <li>Verilerini satmıyoruz ve pazarlama amacıyla paylaşmıyoruz.</li>
+</ul>
+
+<h2>6. Çocuklar</h2>
+<p>Çapari 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+
+<h2>7. Hakların</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) kapsamında verilerine erişme, düzeltilmesini ya da silinmesini isteme hakkın vardır. Göç bildirimlerini uygulamadan kendin silebilirsin. Diğer talepler için aşağıdaki iletişim kanallarından bize ulaşabilirsin.</p>
+
+<h2>8. Değişiklikler</h2>
+<p>Bu politika değişirse güncel hâli bu sayfada yayınlanır ve üstteki tarih güncellenir.</p>
+
+<h2>9. İletişim</h2>
+<p>Yelkova Studio · Soru ve talepler için: <a href="https://github.com/ismlylmz/capari/issues">github.com/ismlylmz/capari/issues</a> ya da Google Play mağaza sayfasındaki geliştirici e-postası.</p>
+</body>
+</html>
