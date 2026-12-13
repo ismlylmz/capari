@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Çapari Gizlilik Politikası</h1>
-<p class="meta">Yelkova Studio · Son güncelleme: 12 Aralık 2026</p>
+<p class="meta">Yelkova Studio · Son güncelleme: 13 Aralık 2026</p>
 
 <p>Çapari, kıyı ve tekne balıkçıları için av tahmini, tür rehberi, av günlüğü ve göç takibi sunan bir Android uygulamasıdır. Bu metin, uygulamanın hangi verileri kullandığını, nerede tuttuğunu ve kimlerle paylaştığını anlatır. Uygulamada gerçek ad, e-posta ya da telefon numarası istenmez. Av paylaşmak istersen yalnızca bir takma ad seçersin.</p>
 
@@ -24,7 +24,7 @@
   <li><strong>Av günlüğün:</strong> Tür, boy, ağırlık, adet, tarih, yem, not ve eklediğin fotoğraflar.</li>
   <li><strong>Ayarlar:</strong> Seçili nokta, tanıtımın görülüp görülmediği gibi tercihler.</li>
 </ul>
-<p>Sen paylaşmadıkça bu veriler sunucularımıza gönderilmez. Tek istisna fotoğraflardır: balık kontrolü için bir kez gönderilir ve saklanmaz (bkz. 4. bölüm). Uygulamayı silersen ya da uygulama verilerini temizlersen kalıcı olarak silinir. Av kartını paylaşmak istersen, paylaşımı sen başlatırsın ve seçtiğin uygulamaya yalnızca o kart gider.</p>
+<p>Sen paylaşmadıkça ya da Google hesabınla yedeklemeyi açmadıkça bu veriler sunucularımıza gönderilmez (bkz. 5. bölüm). Bir istisna daha var: fotoğraflar balık kontrolü için bir kez gönderilir ve saklanmaz (bkz. 4. bölüm). Yedek açık değilse, uygulamayı silersen ya da uygulama verilerini temizlersen kalıcı olarak silinir. Av kartını paylaşmak istersen, paylaşımı sen başlatırsın ve seçtiğin uygulamaya yalnızca o kart gider.</p>
 
 <h2>2. Tahmin için gönderilen konum</h2>
 <p>Tahmini almak için kayıtlı av noktalarının koordinatları hava verisi için <a href="https://api.met.no/">MET Norway</a> (Norveç Meteoroloji Enstitüsü), deniz verisi için <a href="https://open-meteo.com/">Open-Meteo</a> servisine gönderilir. Bu isteklerde adın ya da hesabın yer almaz; servisler telefonunun IP adresini görebilir. Ana ekran widget'ını ya da akşam bildirimini kullanıyorsan aynı istek uygulama kapalıyken de yaklaşık üç saatte bir yapılır. Bu sırada telefonunun konumu alınmaz, yalnızca kaydettiğin noktalar kullanılır. Harita görüntüleri <a href="https://www.openstreetmap.org/">OpenStreetMap</a> sunucularından indirilir; bu sırada telefonunun IP adresi o sunuculara iletilir.</p>
@@ -49,14 +49,26 @@
   <li><strong>Balık kontrolü ve tür tahmini:</strong> Av günlüğüne fotoğraf eklediğinde fotoğraf, konum bilgisi silinip küçültülerek aynı yapay zekâya gönderilir. Amaç fotoğrafta balık olup olmadığına bakmak ve türünü önermektir. Sonuçtan sonra sunucumuzda saklanmaz. İnternet yoksa gönderilmez.</li>
   <li>Sunucu, veritabanı ve yapay zekâ kontrolü <a href="https://www.cloudflare.com/">Cloudflare</a> altyapısında çalışır; verilerin yurt dışındaki sunucularda işlenebilir. Cloudflare, bu içeriği yapay zekâ modellerini eğitmek için <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">kullanmadığını</a> belirtir.</li>
   <li>Yazdığın yorumlar takma adınla birlikte diğer kullanıcılara görünür. İstediğin zaman silebilirsin.</li>
+  <li><strong>Profil fotoğrafı</strong> eklersen fotoğraf kare kesilip küçültülür, konum ve cihaz bilgisi silinir ve aynı yapay zekâ ile kontrol edilir. Uygunsuz bulunan fotoğraf saklanmaz. Kabul edilen fotoğraf takma adınla birlikte diğer kullanıcılara görünür; profilinden kaldırabilirsin.</li>
   <li>Aynı fotoğrafın iki kez paylaşılmaması için fotoğrafın sayısal özeti paylaşımla birlikte tutulur.</li>
   <li>Kötüye kullanımı önlemek için anonim kimliğin, beğeni, şikâyet ve engelleme kayıtların tutulur. IP adresin açık hâliyle saklanmaz; günlük sınırlar ve şikâyetler için geri çevrilemeyen bir özeti kullanılır. Günlük sınır kayıtları ertesi gün silinir.</li>
   <li>Paylaşımlar en fazla <strong>180 gün</strong> tutulur. Reddedilen fotoğraflar hemen silinir.</li>
 </ul>
-<p>Bir paylaşımını istediğin zaman silebilirsin. Profil sayfasındaki <strong>"Profilimi sil"</strong> takma adını, tüm paylaşımlarını, yorumlarını, beğenilerini, şikâyet ve engelleme kayıtlarını siler. Uygunsuz paylaşım yaptığı için uyarı alan ya da paylaşımı kapatılan kişilerde, yeniden başlamayı önlemek için yalnızca anonim kimlik ve bu durumun kaydı kalır.</p>
+<p>Bir paylaşımını istediğin zaman silebilirsin. Profil sayfasındaki <strong>"Profilimi sil"</strong> takma adını, profil fotoğrafını, tüm paylaşımlarını, yorumlarını, beğenilerini, şikâyet ve engelleme kayıtlarını ve varsa yedeğini siler. Uygunsuz paylaşım yaptığı için uyarı alan ya da paylaşımı kapatılan kişilerde, yeniden başlamayı önlemek için yalnızca anonim kimlik ve bu durumun kaydı kalır.</p>
 <p>Paylaşımda <a href="kullanim.html">topluluk kuralları</a> geçerlidir.</p>
 
-<h2>5. İzinler</h2>
+<h2>5. Google ile giriş ve yedek (isteğe bağlı)</h2>
+<p>Google hesabınla devam etmeyi seçersen:</p>
+<ul>
+  <li>Google bize adını ve <strong>e-posta adresini</strong> bildirir. Bunlar yalnızca girişin için Firebase Authentication'da (Google) tutulur; diğer kullanıcılara gösterilmez ve sana e-posta göndermeyiz.</li>
+  <li><strong>Av noktaların</strong> (adı ve tam koordinatları), seçili noktan, <strong>av günlüğün</strong> (notların dahil) ve günlükteki <strong>fotoğraflar</strong> sunucumuzda yedeklenir. Fotoğraflar küçültülür; konum ve cihaz bilgisi silinir. Yedeği yalnızca sen görürsün; başka kullanıcılara gösterilmez ve yapay zekâya gönderilmez.</li>
+  <li>Amaç telefon değiştirdiğinde ya da uygulamayı yeniden kurduğunda verilerinin geri gelmesidir. Değişiklikler birkaç saniye içinde yedeklenir; günlükten sildiğin bir avın fotoğrafı yedekten de silinir.</li>
+  <li>Yedek, paylaşım sunucusuyla aynı <a href="https://www.cloudflare.com/">Cloudflare</a> altyapısında tutulur.</li>
+  <li>Google hesabından çıktığında telefonundaki veriler kalır, yedek sunucuda durur. Yedeğin silinmesi için profil sayfasındaki <strong>"Profilimi sil"</strong>i kullanabilir ya da bize yazabilirsin.</li>
+</ul>
+<p>Takma adla devam edersen e-posta istenmez ve verilerin yalnızca telefonunda kalır.</p>
+
+<h2>6. İzinler</h2>
 <ul>
   <li><strong>Konum:</strong> Bulunduğun yeri av noktası olarak eklemek ve göç bildirimi göndermek için. Yalnızca bu işlemleri başlattığında kullanılır; arka planda konum alınmaz.</li>
   <li><strong>Kamera ve fotoğraflar:</strong> Av günlüğüne fotoğraf eklemek için. Fotoğraf balık kontrolü için bir kez gönderilir ve saklanmaz. Sen Çapari'de paylaşmadıkça başka kimse görmez.</li>
@@ -64,23 +76,23 @@
   <li><strong>İnternet:</strong> Tahmin, harita ve göç bildirimleri için.</li>
 </ul>
 
-<h2>6. Yapmadıklarımız</h2>
+<h2>7. Yapmadıklarımız</h2>
 <ul>
   <li>Reklam göstermiyoruz ve reklam kimliği kullanmıyoruz.</li>
   <li>Analiz ya da takip aracı kullanmıyoruz.</li>
   <li>Verilerini satmıyoruz ve pazarlama amacıyla paylaşmıyoruz.</li>
 </ul>
 
-<h2>7. Çocuklar</h2>
+<h2>8. Çocuklar</h2>
 <p>Çapari 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz. Av paylaşımı 18 yaş ve üzeri içindir.</p>
 
-<h2>8. Hakların</h2>
+<h2>9. Hakların</h2>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) kapsamında verilerine erişme, düzeltilmesini ya da silinmesini isteme hakkın vardır. Göç bildirimlerini uygulamadan kendin silebilirsin. Diğer talepler için aşağıdaki adresten bize yazabilirsin.</p>
 
-<h2>9. Değişiklikler</h2>
+<h2>10. Değişiklikler</h2>
 <p>Bu politika değişirse güncel hâli bu sayfada yayınlanır ve üstteki tarih güncellenir.</p>
 
-<h2>10. İletişim</h2>
+<h2>11. İletişim</h2>
 <p>Yelkova Studio · E-posta: <a href="mailto:isoylmz@gmail.com">isoylmz@gmail.com</a></p>
 </body>
 </html>
